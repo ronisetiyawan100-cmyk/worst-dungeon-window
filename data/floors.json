@@ -1,0 +1,182 @@
+[
+ {
+  "floor": 1,
+  "name": "Slime Meadow Gate",
+  "desc": "The meadow looks friendly. The grass is wet for a reason.",
+  "bg_color": "#16201A",
+  "accent_color": "#5A9E4B",
+  "scene": "A wooden gate into a dusk meadow, wildflowers, a crooked 'WELCOME' sign and a green slime trail across the path.",
+  "act": 1
+ },
+ {
+  "floor": 2,
+  "name": "Puddle Path",
+  "desc": "Every puddle here is waiting for someone to step in it.",
+  "bg_color": "#16201A",
+  "accent_color": "#5A9E4B",
+  "scene": "A muddy dirt path through tall grass dotted with shiny blue puddles that seem to wobble.",
+  "act": 1
+ },
+ {
+  "floor": 3,
+  "name": "The Too-Tall Grass",
+  "desc": "You can't see the slimes. They can see you.",
+  "bg_color": "#16201A",
+  "accent_color": "#5A9E4B",
+  "scene": "Knee-high grass waving in the wind, with small green bumps moving between the stalks.",
+  "act": 1
+ },
+ {
+  "floor": 4,
+  "name": "Sticky Picnic Spot",
+  "desc": "Someone left a picnic. Something ate the picnic.",
+  "bg_color": "#16201A",
+  "accent_color": "#5A9E4B",
+  "scene": "A checkered picnic blanket covered in slime, a tipped-over basket and sticky white goo on the sandwiches.",
+  "act": 1
+ },
+ {
+  "floor": 5,
+  "name": "Big Slime Hill",
+  "desc": "Mini-boss floor: the hill is not a hill.",
+  "bg_color": "#16201A",
+  "accent_color": "#5A9E4B",
+  "scene": "A round grassy hill that is clearly breathing, with a golden glow and a tiny flag stuck on top.",
+  "act": 1
+ },
+ {
+  "floor": 6,
+  "name": "Hay Fever Fields",
+  "desc": "Bring tissues. The flowers are armed.",
+  "bg_color": "#16201A",
+  "accent_color": "#5A9E4B",
+  "scene": "A field of yellow flowers releasing pollen clouds, bees flying away in panic.",
+  "act": 1
+ },
+ {
+  "floor": 7,
+  "name": "The Muddy Pigpen",
+  "desc": "The pigs left. The mud stayed and got ideas.",
+  "bg_color": "#16201A",
+  "accent_color": "#5A9E4B",
+  "scene": "An abandoned pigpen with a broken fence, deep brown mud and bubbling holes.",
+  "act": 1
+ },
+ {
+  "floor": 8,
+  "name": "Beehive Orchard",
+  "desc": "The bees quit. The honey did not.",
+  "bg_color": "#16201A",
+  "accent_color": "#5A9E4B",
+  "scene": "Apple trees with dripping beehives, orange honey pooling on the grass.",
+  "act": 1
+ },
+ {
+  "floor": 9,
+  "name": "Thornbush Maze",
+  "desc": "Every shortcut is a thorn bush. Every thorn bush is a slime.",
+  "bg_color": "#16201A",
+  "accent_color": "#5A9E4B",
+  "scene": "A hedge maze of red thorny bushes with red slimes peeking out of the corners.",
+  "act": 1
+ },
+ {
+  "floor": 10,
+  "name": "Mega Slime Pond",
+  "desc": "Final floor of Act 1: the pond is the boss.",
+  "bg_color": "#16201A",
+  "accent_color": "#5A9E4B",
+  "scene": "A wide purple pond at sunset with a giant slime rising out of it, ducks fleeing.",
+  "act": 1
+ },
+ {
+  "floor": 11,
+  "act": 2,
+  "name": "Scorpion Sand Gate",
+  "desc": "Act 2: the sun is hot, the sand is hotter, the scorpions are rude.",
+  "bg_color": "#241A10",
+  "accent_color": "#FFC832",
+  "scene": "A sandstone archway half buried in dunes, a skull on a stick and tiny pincer tracks."
+ },
+ {
+  "floor": 12,
+  "act": 2,
+  "name": "Sunburn Dunes",
+  "desc": "No shade, no water, no mercy.",
+  "bg_color": "#241A10",
+  "accent_color": "#FFC832",
+  "scene": "Rolling orange dunes under a blinding sun, heat waves shimmering above the sand."
+ },
+ {
+  "floor": 13,
+  "act": 2,
+  "name": "Cactus Grove",
+  "desc": "The cacti are friendly. The things living in them are not.",
+  "bg_color": "#241A10",
+  "accent_color": "#FFC832",
+  "scene": "A cluster of tall cacti, some with spiky shapes moving behind them."
+ },
+ {
+  "floor": 14,
+  "act": 2,
+  "name": "Bone Valley",
+  "desc": "Everyone who came here before you is still here.",
+  "bg_color": "#241A10",
+  "accent_color": "#FFC832",
+  "scene": "A valley littered with huge bleached bones and ribcages sticking out of the sand."
+ },
+ {
+  "floor": 15,
+  "act": 2,
+  "name": "Twin-Tail Canyon",
+  "desc": "Mini-boss floor: two tails, zero chill.",
+  "bg_color": "#241A10",
+  "accent_color": "#FFC832",
+  "scene": "A narrow red canyon with two giant scorpion tail shadows on the cliff walls."
+ },
+ {
+  "floor": 16,
+  "act": 2,
+  "name": "Sinking Sands",
+  "desc": "Stand still and the floor eats you. Keep moving.",
+  "bg_color": "#241A10",
+  "accent_color": "#FFC832",
+  "scene": "Swirling sand pits with half-sunk treasure chests and a lost sandal."
+ },
+ {
+  "floor": 17,
+  "act": 2,
+  "name": "Mirage Oasis",
+  "desc": "The water cooler is fake. The scorpion is real.",
+  "bg_color": "#241A10",
+  "accent_color": "#FFC832",
+  "scene": "A shimmering oasis with palm trees and a water cooler that flickers in and out of existence."
+ },
+ {
+  "floor": 18,
+  "act": 2,
+  "name": "Golden Tomb",
+  "desc": "Shiny walls, shiny floor, very shiny stinger.",
+  "bg_color": "#241A10",
+  "accent_color": "#FFC832",
+  "scene": "An ancient tomb entrance with gold coins spilling out and gold scorpion carvings."
+ },
+ {
+  "floor": 19,
+  "act": 2,
+  "name": "Venom Wells",
+  "desc": "Do not drink from the wells. Do not even look at them.",
+  "bg_color": "#241A10",
+  "accent_color": "#FFC832",
+  "scene": "Old stone wells oozing purple liquid, warning signs written in many languages."
+ },
+ {
+  "floor": 20,
+  "act": 2,
+  "name": "Mega Scorpion Throne",
+  "desc": "Final floor of Act 2: the sandstorm has a king.",
+  "bg_color": "#241A10",
+  "accent_color": "#FFC832",
+  "scene": "A huge sandstone throne in the middle of a sandstorm with a giant scorpion curled on it."
+ }
+]

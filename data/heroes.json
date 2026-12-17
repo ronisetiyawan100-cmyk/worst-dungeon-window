@@ -1,0 +1,207 @@
+[
+{
+"class": "Knight",
+"damage": 10,
+"defense": 5,
+"hp": 100,
+"id": "knight",
+"name": "Knight",
+"position": "front",
+"role": "tank",
+"skill": "Shield Wall",
+"skill_cooldown": 12,
+"skills": [
+"shield_wall",
+"taunt"
+],
+"speed": 0.6,
+"unlock_gold": 0
+},
+{
+"class": "Stonewall Sam",
+"damage": 6,
+"defense": 8,
+"hp": 140,
+"id": "stonewall_sam",
+"name": "Stonewall Sam",
+"position": "front",
+"role": "tank",
+"skill": "Taunt",
+"skill_cooldown": 15,
+"skills": [
+"taunt"
+],
+"speed": 0.4,
+"unlock_gold": 150
+},
+{
+"class": "Sister Mildred",
+"damage": 4,
+"defense": 2,
+"hp": 60,
+"id": "sister_mildred",
+"name": "Sister Mildred",
+"position": "back",
+"role": "healer",
+"skill": "Patch Up",
+"skill_cooldown": 8,
+"skills": [
+"patch_up"
+],
+"speed": 0.7,
+"unlock_gold": 120
+},
+{
+"class": "Bard Bob",
+"damage": 5,
+"defense": 1,
+"hp": 55,
+"id": "bard_bob",
+"name": "Bard Bob",
+"position": "back",
+"role": "support",
+"skill": "Off-Key Song",
+"skill_cooldown": 14,
+"skills": [
+"off_key_song"
+],
+"speed": 0.7,
+"unlock_gold": 180
+},
+{
+"class": "Shadow Nina",
+"damage": 22,
+"defense": 0,
+"hp": 50,
+"id": "shadow_nina",
+"name": "Shadow Nina",
+"position": "back",
+"role": "assassin",
+"skill": "Backstab",
+"skill_cooldown": 10,
+"skills": [
+"backstab"
+],
+"speed": 2.2,
+"unlock_gold": 200
+},
+{
+"class": "Dagger Dan",
+"damage": 18,
+"defense": 1,
+"hp": 45,
+"id": "dagger_dan",
+"name": "Dagger Dan",
+"position": "back",
+"role": "assassin",
+"skill": "Double Cut",
+"skill_cooldown": 9,
+"skills": [
+"double_cut"
+],
+"speed": 3.0,
+"unlock_gold": 160
+},
+{
+"class": "Ranger",
+"damage": 12,
+"defense": 2,
+"hp": 70,
+"id": "ranger",
+"name": "Ranger",
+"position": "back",
+"role": "archer",
+"skill": "Rain of Arrows",
+"skill_cooldown": 11,
+"skills": [
+"rain_of_arrows"
+],
+"speed": 1.5,
+"unlock_gold": 0
+},
+{
+"class": "Crossbow Cleo",
+"damage": 16,
+"defense": 2,
+"hp": 65,
+"id": "crossbow_cleo",
+"name": "Crossbow Cleo",
+"position": "back",
+"role": "archer",
+"skill": "Piercing Bolt",
+"skill_cooldown": 10,
+"skills": [
+"piercing_bolt"
+],
+"speed": 1.5,
+"unlock_gold": 170
+},
+{
+"class": "Sorcerer",
+"damage": 16,
+"defense": 1,
+"hp": 55,
+"id": "sorcerer",
+"name": "Sorcerer",
+"position": "back",
+"role": "mage",
+"skill": "Fireball Mess",
+"skill_cooldown": 12,
+"skills": [
+"fireball_mess"
+],
+"speed": 0.9,
+"unlock_gold": 0
+},
+{
+"class": "Witch Wanda",
+"damage": 14,
+"defense": 1,
+"hp": 50,
+"id": "witch_wanda",
+"name": "Witch Wanda",
+"position": "back",
+"role": "mage",
+"skill": "Bad Luck Curse",
+"skill_cooldown": 13,
+"skills": [
+"bad_luck_curse"
+],
+"speed": 0.9,
+"unlock_gold": 190
+},
+{
+"class": "Weapon Master Ken",
+"damage": 13,
+"defense": 4,
+"hp": 85,
+"id": "weapon_master_ken",
+"name": "Weapon Master Ken",
+"position": "front",
+"role": "weapon_master",
+"skill": "Perfect Form",
+"skill_cooldown": 12,
+"skills": [
+"perfect_form"
+],
+"speed": 1.3,
+"unlock_gold": 250
+},
+{
+"class": "Spear Sara",
+"damage": 14,
+"defense": 3,
+"hp": 80,
+"id": "spear_sara",
+"name": "Spear Sara",
+"position": "front",
+"role": "weapon_master",
+"skill": "Spear Spin",
+"skill_cooldown": 11,
+"skills": [
+"spear_spin"
+],
+"speed": 1.3,
+"unlock_gold": 220
+}
+]

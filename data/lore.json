@@ -1,0 +1,166 @@
+{
+ "floors": [
+  {
+   "floor": 1,
+   "intro": "Welcome to the meadow. Please wipe your boots. They're covered in slime."
+  },
+  {
+   "floor": 2,
+   "intro": "Watch your step. Some puddles bite back."
+  },
+  {
+   "floor": 3,
+   "intro": "The grass is moving. There is no wind."
+  },
+  {
+   "floor": 4,
+   "intro": "Free picnic! Only slightly digested."
+  },
+  {
+   "floor": 5,
+   "intro": "Mini-boss ahead. That hill just blinked."
+  },
+  {
+   "floor": 6,
+   "intro": "Pollen count: lethal. Slime count: also lethal."
+  },
+  {
+   "floor": 7,
+   "intro": "The pigs moved out. The mud got promoted."
+  },
+  {
+   "floor": 8,
+   "intro": "Sweet, sticky and absolutely trying to kill you."
+  },
+  {
+   "floor": 9,
+   "intro": "Every bush here is a hug you don't want."
+  },
+  {
+   "floor": 10,
+   "intro": "The pond is quiet. Too quiet. Too purple."
+  },
+  {
+   "floor": 11,
+   "intro": "Act 2: the desert. Bring water. Bring a bigger sword."
+  },
+  {
+   "floor": 12,
+   "intro": "Sunscreen won't save you, but it can't hurt."
+  },
+  {
+   "floor": 13,
+   "intro": "Don't hug the cacti. Something already is."
+  },
+  {
+   "floor": 14,
+   "intro": "These bones were adventurers once. Say hi."
+  },
+  {
+   "floor": 15,
+   "intro": "Mini-boss ahead. Count the tails. Then run."
+  },
+  {
+   "floor": 16,
+   "intro": "Keep moving. The sand is hungry today."
+  },
+  {
+   "floor": 17,
+   "intro": "An oasis! Free water! ...Never mind."
+  },
+  {
+   "floor": 18,
+   "intro": "So much gold. So many stingers guarding it."
+  },
+  {
+   "floor": 19,
+   "intro": "The wells are purple. Water is not purple."
+  },
+  {
+   "floor": 20,
+   "intro": "The sandstorm bows to one king. He's very pinchy."
+  }
+ ],
+ "taunts": [
+  {
+   "monster": "Green Slime",
+   "taunt": "Blorp! That means 'get off my lawn' in slime."
+  },
+  {
+   "monster": "Puddle Slime",
+   "taunt": "Step in me. I dare you. Your socks won't survive."
+  },
+  {
+   "monster": "Grass Slime",
+   "taunt": "You can't see me. That's the whole point."
+  },
+  {
+   "monster": "Sticky Slime",
+   "taunt": "Stay a while. Stay forever, actually."
+  },
+  {
+   "monster": "Big Slime",
+   "taunt": "I'm not fat, I'm just several slimes in a trench coat."
+  },
+  {
+   "monster": "Pollen Slime",
+   "taunt": "Achoo! Sorry. Not sorry. Achoo!"
+  },
+  {
+   "monster": "Mud Slime",
+   "taunt": "This is my spa day and you're ruining it."
+  },
+  {
+   "monster": "Honey Slime",
+   "taunt": "Aww, you're sweet. Let me make you stickier."
+  },
+  {
+   "monster": "Thorn Slime",
+   "taunt": "Free hugs! Terms and conditions apply."
+  },
+  {
+   "monster": "Mega Slime",
+   "taunt": "I ate the last party. You're dessert."
+  },
+  {
+   "monster": "Sand Scorpion",
+   "taunt": "Snip snip. That's the sound of your health bar."
+  },
+  {
+   "monster": "Sunburnt Scorpion",
+   "taunt": "I'm red because I'm angry. And sunburnt. Mostly angry."
+  },
+  {
+   "monster": "Cactus Scorpion",
+   "taunt": "Touch me. See what happens. Spoiler: ouch."
+  },
+  {
+   "monster": "Bone Scorpion",
+   "taunt": "Rattle rattle. Your bones will match my decor."
+  },
+  {
+   "monster": "Twin-Tail Scorpion",
+   "taunt": "Two tails, two stings, one very short fight."
+  },
+  {
+   "monster": "Dune Scorpion",
+   "taunt": "Now you see me, now you're under the sand."
+  },
+  {
+   "monster": "Mirage Scorpion",
+   "taunt": "Am I real? Your health bar thinks so."
+  },
+  {
+   "monster": "Golden Scorpion",
+   "taunt": "Your gold looks lonely. Let me hold it."
+  },
+  {
+   "monster": "Venom Scorpion",
+   "taunt": "Don't worry, the poison is organic."
+  },
+  {
+   "monster": "Mega Scorpion",
+   "taunt": "Bow before the king of sand. Or don't. You'll be lower soon."
+  }
+ ]
+}

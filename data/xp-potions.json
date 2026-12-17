@@ -1,0 +1,50 @@
+[
+ {
+  "id": "xp_potion_small_01",
+  "name": "Small XP Potion",
+  "rarity": "Common",
+  "xp": 50,
+  "price": 25,
+  "stat_damage": 0,
+  "stat_hp": 0,
+  "type": "xp_potion",
+  "icon": "res://assets/ui/items/potion_small_01.png",
+  "icon_tint": "#7A5AC8"
+ },
+ {
+  "id": "xp_potion_medium_01",
+  "name": "Medium XP Potion",
+  "rarity": "Uncommon",
+  "xp": 150,
+  "price": 65,
+  "stat_damage": 0,
+  "stat_hp": 0,
+  "type": "xp_potion",
+  "icon": "res://assets/ui/items/potion_medium_01.png",
+  "icon_tint": "#7A5AC8"
+ },
+ {
+  "id": "xp_potion_large_01",
+  "name": "Large XP Potion",
+  "rarity": "Rare",
+  "xp": 400,
+  "price": 160,
+  "stat_damage": 0,
+  "stat_hp": 0,
+  "type": "xp_potion",
+  "icon": "res://assets/ui/items/potion_large_01.png",
+  "icon_tint": "#5B8DB2"
+ },
+ {
+  "id": "xp_potion_overtime_01",
+  "name": "Bottled Overtime",
+  "rarity": "Epic",
+  "xp": 1200,
+  "price": 420,
+  "stat_damage": 0,
+  "stat_hp": 0,
+  "type": "xp_potion",
+  "icon": "res://assets/ui/items/potion_epic_01.png",
+  "icon_tint": "#FFC832"
+ }
+]

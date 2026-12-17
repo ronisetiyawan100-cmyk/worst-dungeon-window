@@ -1,0 +1,8 @@
+.godot/
+*.import
+export_presets.cfg
+builds/
+exports/
+*.exe
+*.pck
+.DS_Store

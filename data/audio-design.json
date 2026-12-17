@@ -1,0 +1,100 @@
+{
+ "music": {
+  "menu": {
+   "mood": "Lazy and slightly creepy, like a haunted elevator that also sells timeshares.",
+   "tempo_bpm": 84,
+   "instruments": [
+    "square lead (soft)",
+    "triangle bass",
+    "noise hi-hat (sparse)",
+    "detuned music-box arpeggio"
+   ],
+   "desc": "A short loopable minor-key waltz with a wobbly off-key note every 8 bars as the 'worst' joke."
+  },
+  "battle": {
+   "mood": "Bouncy and determined, heroes who are bad at their job but keep trying.",
+   "tempo_bpm": 138,
+   "instruments": [
+    "pulse lead 25%",
+    "pulse harmony 12.5%",
+    "triangle bass",
+    "noise snare and kick"
+   ],
+   "desc": "A 60-second seamless loop in D minor with a catchy 4-bar hook, built so it never ends on a cadence and the loop point is invisible."
+  },
+  "boss": {
+   "mood": "Tense and pompous, a landlord who thinks he is a dark lord.",
+   "tempo_bpm": 156,
+   "instruments": [
+    "pulse lead with vibrato",
+    "square brass stabs",
+    "triangle bass (octave jumps)",
+    "noise drums (double-time)",
+    "low organ-like square pad"
+   ],
+   "desc": "A dramatic loop with a cash-register 'ka-ching' stab on the downbeat every 16 bars to keep the dark-comedy tone."
+  }
+ },
+ "sfx": {
+  "sword_slash": {
+   "desc": "Quick descending noise swish with a short metallic square-wave ping at the end.",
+   "duration_sec": 0.2,
+   "pitch": "mid"
+  },
+  "arrow_shoot": {
+   "desc": "Short rising pitch zip followed by a tiny high 'tock' as the arrow leaves.",
+   "duration_sec": 0.25,
+   "pitch": "high"
+  },
+  "fireball": {
+   "desc": "Crackling noise burst that sweeps down into a soft low whump, like a sneeze made of fire.",
+   "duration_sec": 0.45,
+   "pitch": "low"
+  },
+  "heal": {
+   "desc": "Gentle three-note rising triangle arpeggio with a soft sparkle on the last note.",
+   "duration_sec": 0.5,
+   "pitch": "high"
+  },
+  "monster_hit": {
+   "desc": "Punchy short noise thud with a quick downward pitch bend, plays every attack tick so it must stay soft and not tiring.",
+   "duration_sec": 0.12,
+   "pitch": "mid"
+  },
+  "monster_skill": {
+   "desc": "Warning two-note low buzz then a wet 'blorp' so players know the monster is doing something rude.",
+   "duration_sec": 0.6,
+   "pitch": "low"
+  },
+  "gold_pickup": {
+   "desc": "Bright two-note coin blip, second note an octave higher.",
+   "duration_sec": 0.18,
+   "pitch": "high"
+  },
+  "ui_click": {
+   "desc": "Tiny dry square tick, quiet and neutral.",
+   "duration_sec": 0.05,
+   "pitch": "mid"
+  },
+  "shop_buy": {
+   "desc": "Cash-register 'ka-ching': quick rising arpeggio plus a bell-like ping.",
+   "duration_sec": 0.4,
+   "pitch": "high"
+  },
+  "hero_recruit": {
+   "desc": "Short heroic four-note fanfare that ends on one deliberately wrong note.",
+   "duration_sec": 0.9,
+   "pitch": "mid"
+  },
+  "floor_clear": {
+   "desc": "Cheerful rising major arpeggio with a little drum roll, short enough not to interrupt the flow.",
+   "duration_sec": 1.2,
+   "pitch": "mid"
+  },
+  "dungeon_cleared": {
+   "desc": "Full victory jingle that builds up grandly, then ends with a sad deflating kazoo-like slide down.",
+   "duration_sec": 4.0,
+   "pitch": "mid"
+  }
+ }
+}

@@ -1,0 +1,734 @@
+[
+ {
+  "id": "sword_rusty_01",
+  "name": "Rusty Sword",
+  "price": 20,
+  "rarity": "Common",
+  "stat_damage": 5,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "sword"
+ },
+ {
+  "id": "shield_wood_01",
+  "name": "Wooden Shield",
+  "price": 15,
+  "rarity": "Common",
+  "stat_damage": 0,
+  "stat_hp": 20,
+  "slot": "weapon",
+  "weapon_class": "shield"
+ },
+ {
+  "id": "potion_small_01",
+  "name": "Small Potion",
+  "price": 10,
+  "rarity": "Common",
+  "stat_damage": 0,
+  "stat_hp": 30,
+  "slot": "consumable"
+ },
+ {
+  "id": "bow_cracked_01",
+  "name": "Cracked Bow",
+  "price": 25,
+  "rarity": "Common",
+  "stat_damage": 7,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "bow"
+ },
+ {
+  "id": "hat_pointy_01",
+  "name": "Pointy Hat",
+  "price": 30,
+  "rarity": "Uncommon",
+  "stat_damage": 4,
+  "stat_hp": 10,
+  "slot": "armor",
+  "armor_weight": "light"
+ },
+ {
+  "id": "boots_squeaky_01",
+  "name": "Squeaky Boots",
+  "price": 18,
+  "rarity": "Common",
+  "stat_damage": 0,
+  "stat_hp": 5,
+  "slot": "trinket"
+ },
+ {
+  "id": "sword_butter_01",
+  "name": "Butter Knife Sword",
+  "price": 40,
+  "rarity": "Uncommon",
+  "stat_damage": 9,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "sword"
+ },
+ {
+  "id": "ring_lucky_01",
+  "name": "Lucky Ring",
+  "price": 50,
+  "rarity": "Rare",
+  "stat_damage": 3,
+  "stat_hp": 15,
+  "slot": "trinket"
+ },
+ {
+  "id": "armor_cardboard_01",
+  "name": "Cardboard Armor",
+  "price": 35,
+  "rarity": "Uncommon",
+  "stat_damage": 0,
+  "stat_hp": 40,
+  "slot": "armor",
+  "armor_weight": "heavy"
+ },
+ {
+  "id": "wand_stick_01",
+  "name": "Stick Wand",
+  "price": 45,
+  "rarity": "Rare",
+  "stat_damage": 12,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "staff"
+ },
+ {
+  "id": "dagger_spoon_01",
+  "name": "Spoon Dagger",
+  "price": 22,
+  "rarity": "Common",
+  "stat_damage": 6,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "dagger"
+ },
+ {
+  "id": "helmet_bucket_01",
+  "name": "Bucket Helmet",
+  "price": 28,
+  "rarity": "Common",
+  "stat_damage": 0,
+  "stat_hp": 25,
+  "slot": "armor",
+  "armor_weight": "heavy"
+ },
+ {
+  "id": "cape_towel_01",
+  "name": "Towel Cape",
+  "price": 24,
+  "rarity": "Common",
+  "stat_damage": 2,
+  "stat_hp": 10,
+  "slot": "armor",
+  "armor_weight": "light"
+ },
+ {
+  "id": "gloves_oven_01",
+  "name": "Oven Gloves",
+  "price": 26,
+  "rarity": "Common",
+  "stat_damage": 1,
+  "stat_hp": 15,
+  "slot": "trinket"
+ },
+ {
+  "id": "amulet_paperclip_01",
+  "name": "Paperclip Amulet",
+  "price": 60,
+  "rarity": "Rare",
+  "stat_damage": 5,
+  "stat_hp": 20,
+  "slot": "trinket"
+ },
+ {
+  "id": "sword_mop_01",
+  "name": "Mop Sword",
+  "price": 38,
+  "rarity": "Uncommon",
+  "stat_damage": 8,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "sword"
+ },
+ {
+  "id": "shield_pizza_01",
+  "name": "Pizza Shield",
+  "price": 42,
+  "rarity": "Uncommon",
+  "stat_damage": 0,
+  "stat_hp": 35,
+  "slot": "weapon",
+  "weapon_class": "shield"
+ },
+ {
+  "id": "potion_medium_01",
+  "name": "Medium Potion",
+  "price": 25,
+  "rarity": "Common",
+  "stat_damage": 0,
+  "stat_hp": 60,
+  "slot": "consumable"
+ },
+ {
+  "id": "bow_rubber_01",
+  "name": "Rubber Band Bow",
+  "price": 32,
+  "rarity": "Uncommon",
+  "stat_damage": 9,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "bow"
+ },
+ {
+  "id": "staff_broom_01",
+  "name": "Broom Staff",
+  "price": 48,
+  "rarity": "Rare",
+  "stat_damage": 13,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "staff"
+ },
+ {
+  "id": "boots_slipper_01",
+  "name": "Slipper Boots",
+  "price": 20,
+  "rarity": "Common",
+  "stat_damage": 0,
+  "stat_hp": 8,
+  "slot": "trinket"
+ },
+ {
+  "id": "ring_rubber_01",
+  "name": "Rubber Ring",
+  "price": 15,
+  "rarity": "Common",
+  "stat_damage": 1,
+  "stat_hp": 5,
+  "slot": "trinket"
+ },
+ {
+  "id": "armor_newspaper_01",
+  "name": "Newspaper Armor",
+  "price": 30,
+  "rarity": "Common",
+  "stat_damage": 0,
+  "stat_hp": 30,
+  "slot": "armor",
+  "armor_weight": "light"
+ },
+ {
+  "id": "dagger_fork_01",
+  "name": "Fork Dagger",
+  "price": 27,
+  "rarity": "Common",
+  "stat_damage": 7,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "dagger"
+ },
+ {
+  "id": "helmet_colander_01",
+  "name": "Colander Helmet",
+  "price": 33,
+  "rarity": "Uncommon",
+  "stat_damage": 0,
+  "stat_hp": 28,
+  "slot": "armor",
+  "armor_weight": "heavy"
+ },
+ {
+  "id": "sword_iron_01",
+  "name": "Iron Sword",
+  "price": 80,
+  "rarity": "Rare",
+  "stat_damage": 15,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "sword"
+ },
+ {
+  "id": "shield_iron_01",
+  "name": "Iron Shield",
+  "price": 70,
+  "rarity": "Rare",
+  "stat_damage": 0,
+  "stat_hp": 50,
+  "slot": "weapon",
+  "weapon_class": "shield"
+ },
+ {
+  "id": "potion_large_01",
+  "name": "Large Potion",
+  "price": 50,
+  "rarity": "Uncommon",
+  "stat_damage": 0,
+  "stat_hp": 100,
+  "slot": "consumable"
+ },
+ {
+  "id": "bow_hunting_01",
+  "name": "Hunting Bow",
+  "price": 75,
+  "rarity": "Rare",
+  "stat_damage": 16,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "bow"
+ },
+ {
+  "id": "wand_crystal_01",
+  "name": "Crystal Wand",
+  "price": 90,
+  "rarity": "Epic",
+  "stat_damage": 20,
+  "stat_hp": 10,
+  "slot": "weapon",
+  "weapon_class": "staff"
+ },
+ {
+  "id": "armor_leather_01",
+  "name": "Leather Armor",
+  "price": 65,
+  "rarity": "Rare",
+  "stat_damage": 0,
+  "stat_hp": 55,
+  "slot": "armor",
+  "armor_weight": "medium"
+ },
+ {
+  "id": "boots_leather_01",
+  "name": "Leather Boots",
+  "price": 40,
+  "rarity": "Uncommon",
+  "stat_damage": 2,
+  "stat_hp": 12,
+  "slot": "trinket"
+ },
+ {
+  "id": "ring_gold_01",
+  "name": "Gold Ring",
+  "price": 120,
+  "rarity": "Epic",
+  "stat_damage": 8,
+  "stat_hp": 25,
+  "slot": "trinket"
+ },
+ {
+  "id": "amulet_moon_01",
+  "name": "Moon Amulet",
+  "price": 110,
+  "rarity": "Epic",
+  "stat_damage": 10,
+  "stat_hp": 30,
+  "slot": "trinket"
+ },
+ {
+  "id": "sword_steel_01",
+  "name": "Steel Sword",
+  "price": 130,
+  "rarity": "Epic",
+  "stat_damage": 22,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "sword"
+ },
+ {
+  "id": "shield_steel_01",
+  "name": "Steel Shield",
+  "price": 120,
+  "rarity": "Epic",
+  "stat_damage": 0,
+  "stat_hp": 70,
+  "slot": "weapon",
+  "weapon_class": "shield"
+ },
+ {
+  "id": "helmet_steel_01",
+  "name": "Steel Helmet",
+  "price": 100,
+  "rarity": "Epic",
+  "stat_damage": 0,
+  "stat_hp": 45,
+  "slot": "armor",
+  "armor_weight": "heavy"
+ },
+ {
+  "id": "cape_shadow_01",
+  "name": "Shadow Cape",
+  "price": 95,
+  "rarity": "Epic",
+  "stat_damage": 6,
+  "stat_hp": 20,
+  "slot": "armor",
+  "armor_weight": "medium"
+ },
+ {
+  "id": "dagger_shadow_01",
+  "name": "Shadow Dagger",
+  "price": 105,
+  "rarity": "Epic",
+  "stat_damage": 19,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "dagger"
+ },
+ {
+  "id": "bow_shadow_01",
+  "name": "Shadow Bow",
+  "price": 115,
+  "rarity": "Epic",
+  "stat_damage": 21,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "bow"
+ },
+ {
+  "id": "staff_dungeon_01",
+  "name": "Dungeon Staff",
+  "price": 140,
+  "rarity": "Epic",
+  "stat_damage": 24,
+  "stat_hp": 15,
+  "slot": "weapon",
+  "weapon_class": "staff"
+ },
+ {
+  "id": "potion_epic_01",
+  "name": "Epic Potion",
+  "price": 80,
+  "rarity": "Rare",
+  "stat_damage": 0,
+  "stat_hp": 150,
+  "slot": "consumable"
+ },
+ {
+  "id": "ring_dungeon_01",
+  "name": "Dungeon Ring",
+  "price": 150,
+  "rarity": "Epic",
+  "stat_damage": 10,
+  "stat_hp": 40,
+  "slot": "trinket"
+ },
+ {
+  "id": "sword_worst_01",
+  "name": "Worst Sword",
+  "price": 200,
+  "rarity": "Legendary",
+  "stat_damage": 30,
+  "stat_hp": 10,
+  "slot": "weapon",
+  "weapon_class": "sword"
+ },
+ {
+  "id": "shield_worst_01",
+  "name": "Worst Shield",
+  "price": 180,
+  "rarity": "Legendary",
+  "stat_damage": 0,
+  "stat_hp": 100,
+  "slot": "weapon",
+  "weapon_class": "shield"
+ },
+ {
+  "id": "crown_ape_01",
+  "name": "Crown of the Unluckiest",
+  "price": 250,
+  "rarity": "Legendary",
+  "stat_damage": 15,
+  "stat_hp": 50,
+  "slot": "trinket"
+ },
+ {
+  "id": "boots_window_01",
+  "name": "Window Boots",
+  "price": 160,
+  "rarity": "Epic",
+  "stat_damage": 5,
+  "stat_hp": 30,
+  "slot": "trinket"
+ },
+ {
+  "id": "amulet_slime_01",
+  "name": "Slime Amulet",
+  "price": 90,
+  "rarity": "Rare",
+  "stat_damage": 7,
+  "stat_hp": 25,
+  "slot": "trinket"
+ },
+ {
+  "id": "sword_landlord_01",
+  "name": "Landlord Sword",
+  "price": 220,
+  "rarity": "Legendary",
+  "stat_damage": 28,
+  "stat_hp": 20,
+  "slot": "weapon",
+  "weapon_class": "sword"
+ },
+ {
+  "id": "potion_window_01",
+  "name": "Window Potion",
+  "price": 60,
+  "rarity": "Uncommon",
+  "stat_damage": 0,
+  "stat_hp": 80,
+  "slot": "consumable"
+ },
+ {
+  "id": "bow_window_01",
+  "name": "Window Frame Bow",
+  "price": 210,
+  "rarity": "Legendary",
+  "stat_damage": 29,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "bow"
+ },
+ {
+  "id": "dagger_letter_01",
+  "name": "Letter Opener",
+  "price": 36,
+  "rarity": "Uncommon",
+  "stat_damage": 9,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "dagger"
+ },
+ {
+  "id": "dagger_steak_01",
+  "name": "Steak Knife",
+  "price": 72,
+  "rarity": "Rare",
+  "stat_damage": 15,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "dagger"
+ },
+ {
+  "id": "dagger_rent_01",
+  "name": "Dagger of Overdue Rent",
+  "price": 215,
+  "rarity": "Legendary",
+  "stat_damage": 30,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "dagger"
+ },
+ {
+  "id": "wand_twig_01",
+  "name": "Twig Wand",
+  "price": 22,
+  "rarity": "Common",
+  "stat_damage": 6,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "staff"
+ },
+ {
+  "id": "staff_plunger_01",
+  "name": "Plunger Staff",
+  "price": 38,
+  "rarity": "Uncommon",
+  "stat_damage": 9,
+  "stat_hp": 0,
+  "slot": "weapon",
+  "weapon_class": "staff"
+ },
+ {
+  "id": "staff_worst_01",
+  "name": "Staff of the Worst Window",
+  "price": 230,
+  "rarity": "Legendary",
+  "stat_damage": 31,
+  "stat_hp": 10,
+  "slot": "weapon",
+  "weapon_class": "staff"
+ },
+ {
+  "id": "mace_ladle_01",
+  "name": "Soup Ladle",
+  "price": 18,
+  "rarity": "Common",
+  "stat_damage": 3,
+  "stat_hp": 15,
+  "slot": "weapon",
+  "weapon_class": "mace"
+ },
+ {
+  "id": "mace_pin_01",
+  "name": "Rolling Pin",
+  "price": 34,
+  "rarity": "Uncommon",
+  "stat_damage": 5,
+  "stat_hp": 25,
+  "slot": "weapon",
+  "weapon_class": "mace"
+ },
+ {
+  "id": "mace_spatula_01",
+  "name": "Holy Spatula",
+  "price": 70,
+  "rarity": "Rare",
+  "stat_damage": 9,
+  "stat_hp": 40,
+  "slot": "weapon",
+  "weapon_class": "mace"
+ },
+ {
+  "id": "mace_pan_01",
+  "name": "Blessed Frying Pan",
+  "price": 125,
+  "rarity": "Epic",
+  "stat_damage": 14,
+  "stat_hp": 60,
+  "slot": "weapon",
+  "weapon_class": "mace"
+ },
+ {
+  "id": "mace_vibes_01",
+  "name": "Scepter of Good Vibes",
+  "price": 220,
+  "rarity": "Legendary",
+  "stat_damage": 20,
+  "stat_hp": 90,
+  "slot": "weapon",
+  "weapon_class": "mace"
+ },
+ {
+  "id": "lute_kazoo_01",
+  "name": "Kazoo",
+  "price": 16,
+  "rarity": "Common",
+  "stat_damage": 4,
+  "stat_hp": 10,
+  "slot": "weapon",
+  "weapon_class": "lute"
+ },
+ {
+  "id": "lute_uke_01",
+  "name": "Ukulele of Mild Annoyance",
+  "price": 32,
+  "rarity": "Uncommon",
+  "stat_damage": 7,
+  "stat_hp": 15,
+  "slot": "weapon",
+  "weapon_class": "lute"
+ },
+ {
+  "id": "lute_plain_01",
+  "name": "Actual Lute",
+  "price": 68,
+  "rarity": "Rare",
+  "stat_damage": 11,
+  "stat_hp": 25,
+  "slot": "weapon",
+  "weapon_class": "lute"
+ },
+ {
+  "id": "lute_electric_01",
+  "name": "Electric Lute",
+  "price": 120,
+  "rarity": "Epic",
+  "stat_damage": 17,
+  "stat_hp": 35,
+  "slot": "weapon",
+  "weapon_class": "lute"
+ },
+ {
+  "id": "lute_encore_01",
+  "name": "Lute of the Worst Encore",
+  "price": 215,
+  "rarity": "Legendary",
+  "stat_damage": 24,
+  "stat_hp": 50,
+  "slot": "weapon",
+  "weapon_class": "lute"
+ },
+ {
+  "id": "armor_potlid_01",
+  "name": "Pot Lid Plate",
+  "price": 70,
+  "rarity": "Rare",
+  "stat_damage": 0,
+  "stat_hp": 55,
+  "slot": "armor",
+  "armor_weight": "heavy"
+ },
+ {
+  "id": "armor_worstplate_01",
+  "name": "Worst Plate",
+  "price": 210,
+  "rarity": "Legendary",
+  "stat_damage": 5,
+  "stat_hp": 110,
+  "slot": "armor",
+  "armor_weight": "heavy"
+ },
+ {
+  "id": "armor_hoodie_01",
+  "name": "Hoodie of Doom",
+  "price": 22,
+  "rarity": "Common",
+  "stat_damage": 0,
+  "stat_hp": 18,
+  "slot": "armor",
+  "armor_weight": "medium"
+ },
+ {
+  "id": "armor_tape_01",
+  "name": "Duct Tape Vest",
+  "price": 36,
+  "rarity": "Uncommon",
+  "stat_damage": 0,
+  "stat_hp": 32,
+  "slot": "armor",
+  "armor_weight": "medium"
+ },
+ {
+  "id": "armor_landlord_01",
+  "name": "Landlord Leather",
+  "price": 205,
+  "rarity": "Legendary",
+  "stat_damage": 8,
+  "stat_hp": 95,
+  "slot": "armor",
+  "armor_weight": "medium"
+ },
+ {
+  "id": "armor_bathrobe_01",
+  "name": "Bathrobe of Wisdom",
+  "price": 66,
+  "rarity": "Rare",
+  "stat_damage": 3,
+  "stat_hp": 45,
+  "slot": "armor",
+  "armor_weight": "light"
+ },
+ {
+  "id": "armor_pajama_01",
+  "name": "Starry Pajamas",
+  "price": 115,
+  "rarity": "Epic",
+  "stat_damage": 6,
+  "stat_hp": 60,
+  "slot": "armor",
+  "armor_weight": "light"
+ },
+ {
+  "id": "armor_robe_worst_01",
+  "name": "Robe of the Worst",
+  "price": 205,
+  "rarity": "Legendary",
+  "stat_damage": 10,
+  "stat_hp": 90,
+  "slot": "armor",
+  "armor_weight": "light"
+ }
+]
